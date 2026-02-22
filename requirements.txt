@@ -18,7 +18,7 @@ mlx-lm==0.28.4
 mlx-metal==0.30.0
 numpy==2.3.5
 packaging==25.0
-protobuf==6.33.2
+protobuf==6.33.5
 pydantic==2.12.5
 pydantic-core==2.41.5
 pyyaml==6.0.3
